@@ -1,0 +1,8 @@
+*cache*
+.venv/
+
+/data/*
+!/data/README.md
+
+/reports/*
+!/reports/

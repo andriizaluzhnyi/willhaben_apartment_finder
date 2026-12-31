@@ -1,0 +1,25 @@
+[project]
+name = "willhaben-apartment-finder"
+version = "0.1.0"
+description = "Local Vienna apartment criteria filter and HTML report generator"
+requires-python = ">=3.13"
+dependencies = [
+  "jinja2>=3.1.6",
+  "pydantic>=2.10",
+  "pyyaml>=6.0.2",
+]
+
+[project.scripts]
+apartment-finder = "src.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

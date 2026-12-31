@@ -1,0 +1,16 @@
+search:
+  city: Wien
+  districts: [2, 3, 4, 18, 19, 21, 22]
+  listing_type: rent
+  min_monthly_rent_eur: 1200
+  max_monthly_rent_eur: 2500
+  min_area_sqm: 50
+  min_rooms: 3
+  max_pages: 3  # 90 оголошень на сторінку, пауза 2 с між запитами
+  currency: EUR
+
+report:
+  title: "Пошук квартир у Відні"
+  output: "reports/vienna-apartments.html"
+  open_after_generation: true
+  embed_images: true  # фото всередині HTML: файлом можна поділитися, працює без інтернету
